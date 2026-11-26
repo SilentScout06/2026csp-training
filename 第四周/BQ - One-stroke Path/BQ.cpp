@@ -29,7 +29,7 @@ void dfs(int id,int step){
 	}
 }
 int main(){
-	n,m;cin>>n>>m;
+	cin>>n>>m;
 	for(int i=1,u,v;i<=m;++i){
 		cin>>u>>v;
 //		mp[u][v]=mp[v][u]=1;
