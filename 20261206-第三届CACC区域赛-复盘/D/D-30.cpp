@@ -111,7 +111,7 @@ int main(){
 				F=0;
 		}
 	}
-	if(F==1){
+	if(F==1){ // A性质
 		wrln(0);
 	}else if(F==2){ // B性质
 		for(int i=1;i<=n;++i) g[i]=-1;
@@ -136,7 +136,7 @@ int main(){
 		long long inS=0,eB=0;
 		for(int i=1;i<=n;++i)
 			if(g[i]>=0) ++inS;
-		for(int i=0;i<n;++i){
+		for(int i=1;i<n;++i){
 			if(g[U[i]]>=0&&g[V[i]]>=0)
 				++eB;
 		}
